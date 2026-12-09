@@ -1,8 +1,17 @@
 {
   "window": {
-    "bgn_de": "20261205",
-    "end_de": "20261208",
+    "bgn_de": "20261206",
+    "end_de": "20261209",
     "page_count": 100
   },
-  "filings": []
+  "filings": [
+    {
+      "company": "HL만도",
+      "title": "기타경영사항(자율공시)              (배당기준일 안내)",
+      "filed_at": "20261209",
+      "receipt": "20261209800112",
+      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261209800112",
+      "source_excerpt": ".xforms * { font-family: 돋움체;} .xforms_title * { font-size: 13pt; padding : 0 0 10 0;} .xforms table { font-size: 10px; padding:0px; border-collapse:collapse; color: #3D3D3D; } .xforms td { padding-left:0px; padding-top:0px; border-collapse:collapse; line-height:22px; color: #3D3D3D; /*text-align:right;*/ vertical-align:middle; border: 1px solid #7f7f7f; } .xforms span { /*display: inline-block;*/ padding-left:3px; padding-right: 1px; line-height:22px; padding-top:0px; padding-bottom:0px; text-align:left; vertical-align:middle; border: 0px solid #DBDBDB; } .xforms.img{ border : 0px; } .xforms a:link { color: #194866; text-decoration: none; } .xforms a:active { color: #194866; text-decoration: none; } .xforms a:visited { color: #194866; text-decoration: none; } .xforms A:hover { color:008BE3; text-decoration: none; } .xforms_input{ border: 0px solid #DBDBDB; padding-left:3px; padding-right: 1px; height:22px; padding-top:0px; padding-bottom:0px; text-align:left; } HL만도/기타 경영사항(자율공시)/(2026.12.09)기타 경영사항(자율공시)(배당기준일 안내) 기타 경영사항(자율공시) 1. 제목 배당기준일 안내 2. 주요내용 1. 배당기준일 안내 당사는 2024년 3월 26일 정기주주총회에서 정관 개정을 통해 이사회 결의로 배당기준일을 정할 수 있도록 하였습니다. 2. 배당기준일 관련 유의사항 안내 당사는 2026년 회계연도 결산배당 기준일을 추후 공시할 예정이며, 결산배당이 결정될 경우 해당 배당기준일에 당사 주식을 보유한 주주에게 결산배당을 지급할 예정입니다. 따라서 2026년 회계연도 말일(2026년 12월 31일)에 당사 주식을 보유하더라도 추후 공시 예정인 2026년 회계연도 결산배당 기준일에 당사 주식을 보유하지 않는 경우에는 결산배당이 지급되지 않으니 유의하시기 바랍니다. 3. 결정(확인)일자 2026-12-09 4. 기타 투자판단과 관련한 중요사항 - 배당 여부, 배당금 등 세부 사항은 이사회 결의 후 정기주주총회에서 최종 결정됩니다. - 상기 3. 결정(확인)일자는 공시제출일자입니다. ※ 관련공시 2024-03-26 정기주주총회결과"
+    }
+  ]
 }
