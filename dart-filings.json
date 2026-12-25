@@ -1,17 +1,8 @@
 {
   "window": {
-    "bgn_de": "20261221",
-    "end_de": "20261224",
+    "bgn_de": "20261222",
+    "end_de": "20261225",
     "page_count": 100
   },
-  "filings": [
-    {
-      "company": "지엠비코리아",
-      "title": "단일판매ㆍ공급계약체결              ",
-      "filed_at": "20261221",
-      "receipt": "20261221800453",
-      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261221800453",
-      "source_excerpt": ".xforms * { font-family: 돋움체;} .xforms_title * { font-size: 13pt; padding : 0 0 10 0;} .xforms table { font-size: 10px; padding:0px; border-collapse:collapse; color: #3D3D3D; } .xforms td { padding-left:0px; padding-top:0px; border-collapse:collapse; line-height:22px; color: #3D3D3D; /*text-align:right;*/ vertical-align:middle; border: 1px solid #7f7f7f; } .xforms span { /*display: inline-block;*/ padding-left:3px; padding-right: 1px; line-height:22px; padding-top:0px; padding-bottom:0px; text-align:left; vertical-align:middle; border: 0px solid #DBDBDB; } .xforms.img{ border : 0px; } .xforms a:link { color: #194866; text-decoration: none; } .xforms a:active { color: #194866; text-decoration: none; } .xforms a:visited { color: #194866; text-decoration: none; } .xforms A:hover { color:008BE3; text-decoration: none; } .xforms_input{ border: 0px solid #DBDBDB; padding-left:3px; padding-right: 1px; height:22px; padding-top:0px; padding-bottom:0px; text-align:left; } 지엠비코리아/단일판매ㆍ공급계약체결/(2026.12.21)단일판매ㆍ공급계약체결 단일판매ㆍ공급계약 체결 1. 판매ㆍ공급계약 구분 기타 판매ㆍ공급계약 - 체결계약명 전동식 워터펌프 자동차부품 공급계약 체결 2. 계약내역 계약금액(원) 106,839,660,487 최근매출액(원) 787,271,627,828 매출액대비(%) 13.6 대규모법인여부 미해당 3. 계약상대 한국지엠 - 회사와의 관계 - 4. 판매ㆍ공급지역 한국지엠 국내 공장 5. 계약기간 시작일 2029-07-01 종료일 2036-12-31 6. 주요 계약조건 계약금ㆍ선급금 유무 무 대금지급 조건 등 매월 납품완료후 100% 지급 7. 계약(수주)일자 2026-12-18 8. 공시유보 관련내용 유보사유 - 유보기한 - 9. 기타 투자판단과 관련한 중요사항 - 납품품목 : 전동식워터펌프(가솔린 엔진 냉각용) - 상기 최근 매출액은 2025년말 연결재무제표 기준입니다. - 상기 계약금액은 부가가치세 제외 금액입니다. - 상기 계약은 거래기본계약서에 의한 개별 수주로, 계약금액 및 기간 등은 한국지엠의 계획 기준으로 향후 진행상황에 따라 변동될 수 있습니다. 따라서 공시된 금액은 예상 공급 물량에 당사 공급 단가를 적용한 추정금액입니다. ※ 관련공시 -"
-    }
-  ]
+  "filings": []
 }
