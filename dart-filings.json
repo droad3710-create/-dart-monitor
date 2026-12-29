@@ -1,8 +1,17 @@
 {
   "window": {
-    "bgn_de": "20261225",
-    "end_de": "20261228",
+    "bgn_de": "20261226",
+    "end_de": "20261229",
     "page_count": 100
   },
-  "filings": []
+  "filings": [
+    {
+      "company": "아진전자부품",
+      "title": "기타경영사항(자율공시)              ",
+      "filed_at": "20261228",
+      "receipt": "20261228800119",
+      "source_url": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228800119",
+      "source_excerpt": ".xforms * { font-family: 돋움체;} .xforms_title * { font-size: 13pt; padding : 0 0 10 0;} .xforms table { font-size: 10px; padding:0px; border-collapse:collapse; color: #3D3D3D; } .xforms td { padding-left:0px; padding-top:0px; border-collapse:collapse; line-height:22px; color: #3D3D3D; /*text-align:right;*/ vertical-align:middle; border: 1px solid #7f7f7f; } .xforms span { /*display: inline-block;*/ padding-left:3px; padding-right: 1px; line-height:22px; padding-top:0px; padding-bottom:0px; text-align:left; vertical-align:middle; border: 0px solid #DBDBDB; } .xforms.img{ border : 0px; } .xforms a:link { color: #194866; text-decoration: none; } .xforms a:active { color: #194866; text-decoration: none; } .xforms a:visited { color: #194866; text-decoration: none; } .xforms A:hover { color:008BE3; text-decoration: none; } .xforms_input{ border: 0px solid #DBDBDB; padding-left:3px; padding-right: 1px; height:22px; padding-top:0px; padding-bottom:0px; text-align:left; } 아진전자부품/기타 경영사항(자율공시)/(2026.12.28)기타 경영사항(자율공시) 기타 경영사항(자율공시) 1. 제목 차량용 발향 카트리지 공급 2. 주요내용 1. 납품처 : 오토앤 주식회사 2. 차종 : 제네시스 GV80,G80 3. 납품품목 : 차량용 발향 카트리지 4. 예정공급시기 : 2028년 3. 결정(확인)일자 2026-12-27 4. 기타 투자판단과 관련한 중요사항 - 상기 결정(확인)일자는 당사 내부 의사결정 완료일기준입니다. - 상기 내용은 개발사양 및 생산계획에 따라 공급 시기와 물량이 변동될 수 있습니다. ※ 관련공시 -"
+    }
+  ]
 }
